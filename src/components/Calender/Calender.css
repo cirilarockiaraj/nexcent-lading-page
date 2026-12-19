@@ -1,0 +1,26 @@
+.calender {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: #4D4D4D;
+}
+
+.calender-right {
+    width: 460.1px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.calender-right p {
+    font-size: 13px;
+}
+
+.calender-right button {
+    padding: 9.74px 22.27px;
+    background-color: #4CAF4F;
+    border: none;
+    color: #FFFFFF;
+    width: 125.55px;
+    border-radius: 2.78px;
+}

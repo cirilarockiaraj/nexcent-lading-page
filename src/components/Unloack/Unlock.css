@@ -1,0 +1,39 @@
+.unlock{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    color: #4D4D4D;
+}
+
+.unlock img{
+    width:407.66px;
+    height: 401.4px;
+}
+
+.texts{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.texts p{
+    font-size: 13px;
+}
+
+.right-content{
+    width: 460.1px;
+    height: 187.9px;
+    display: flex;
+    flex-direction: column;
+    gap: 22.27px;
+}
+
+.right-content button{
+    padding: 9.74px 22.27px;
+    background-color: #4CAF4F;
+    border: none;
+    color: #FFFFFF;
+    width: 125.55px;
+    border-radius: 2.78px;
+}

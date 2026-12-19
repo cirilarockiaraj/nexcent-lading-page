@@ -1,0 +1,75 @@
+.hero-banner {
+    background-color: #b1b2b34f;
+    padding-bottom: 25px;
+}
+
+.contents {
+    padding: 66.82px 100.23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-frame {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 22.27px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text h1 {
+    color: #4D4D4D;
+    font-size: 60px;
+}
+
+.text h1 span {
+    color: #4CAF4F;
+}
+
+.text p {
+    color: #717171;
+}
+
+.contents img {
+    width: 322.16px;
+    height: 313.3px;
+}
+
+.left-frame button {
+    background-color: #4CAF4F;
+    color: #FFFFFF;
+    padding: 9.74px 22.27px;
+    width: 89.55px;
+    border: none;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.left-frame button:hover {
+    background-color: #388E3B;
+    cursor: pointer;
+}
+
+.nav-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dot {
+    padding: 4px;
+    border-radius: 50px;
+    background-color: #4CAF4F;
+    opacity: 30%;
+    border: none;
+}
+
+.active {
+    opacity: 100%;
+}

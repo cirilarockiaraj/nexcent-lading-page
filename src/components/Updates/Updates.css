@@ -1,0 +1,46 @@
+.updates{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.update-head{
+    width: 502.64px;
+    text-align: center;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.card {
+    width: 256.15px;
+    position: relative;
+}
+
+.card .card-content {
+    background-color: #f5f7fae0;
+    width: 200.65px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 11.14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: -50px;
+    gap: 20px;
+    border-radius: 5.57px;
+    box-sizing: border-box;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.card .card-content a{
+    text-decoration: none;
+    color: #4CAF4F;
+}

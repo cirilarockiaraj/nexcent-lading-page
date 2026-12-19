@@ -1,0 +1,96 @@
+.footer1{
+    padding: 22.27px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    background-color: #b1b2b34f;
+}
+
+.footer1 h2{
+    width: 617.41px;
+    font-size: 50px;
+}
+
+.footer1 button{
+    padding: 9.74px 22.27px;
+    background-color: #4CAF4F;
+    border: none;
+    color: #FFFFFF;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.footer-big{
+    background-color: #263238;
+    color: #FFFFFF;
+    padding: 44.55px 114.85px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-left .footer-icons{
+    display: flex;
+    gap: 20px;
+}
+
+.footer-left .footer-icons i{
+    font-size: 20px;
+}
+
+.footer-right{
+    display: flex;
+    gap: 50px;
+}
+
+.footer-right h3{
+    margin-bottom: 20px;
+}
+
+.footer-right ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.footer-right ul li {
+    font-size: 13px;
+}
+
+.footer-right .input {
+    position: relative;
+    width: 257.5px;
+}
+
+.footer-right .input input[type="email"] {
+    color: #FFFFFF;
+    background-color: #666868c7;
+    padding: 7px 35px 7px 10px;
+    width: 100%;
+    border: 1px solid #263238;
+    border-radius: 5.57px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.footer-right .input input::placeholder {
+    color: #D9DBE1;
+}
+
+.footer-right .input i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #FFFFFF;
+    cursor: pointer;
+    opacity: 0.7;
+}

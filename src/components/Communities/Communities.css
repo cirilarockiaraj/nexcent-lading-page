@@ -1,0 +1,28 @@
+.community{
+    padding: 16.71px 22.27px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: #ffffff68;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.community img{
+    background-color: #E8F5E9;
+    border-radius: 50% 0;
+}
+
+.communities{
+    padding: 0 100.23px;
+    text-align: center;
+    color: #4D4D4D;
+}
+
+.comunity-card{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 10px;
+}

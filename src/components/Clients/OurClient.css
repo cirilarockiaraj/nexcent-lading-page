@@ -1,0 +1,15 @@
+.our-clients{
+    padding: 0 100.23px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #4D4D4D;
+}
+
+.client-logos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}

@@ -1,0 +1,36 @@
+.achievements{
+    display: flex;
+    padding: 44.55px 100.23px;
+    color: #4D4D4D;
+    justify-content: space-between;
+    background-color: #b1b2b34f;
+}
+
+.left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left h2{
+    font-size: 30px;
+}
+
+.left h2 span{
+    color: #4CAF4F;
+}
+
+.right{
+    display: flex;
+    justify-content: center;
+    margin-left: 100px;
+    flex-wrap: wrap;
+    width: 390px;
+    gap: 20px;
+}
+
+.right .achievement{
+    display: flex;
+    gap: 10px;
+    width: 177.5px;
+}
